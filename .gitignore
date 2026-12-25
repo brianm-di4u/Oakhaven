@@ -1,0 +1,20 @@
+# Downloads belong in GitHub Releases, never in git.
+*.exe
+*.msi
+*.msix
+*.zip
+*.7z
+*.rar
+*.bin
+*.iso
+*.pak
+*.ucas
+*.utoc
+*.pdb
+*.part*
+
+# Working copies and system files
+/release/
+Thumbs.db
+desktop.ini
+.DS_Store
