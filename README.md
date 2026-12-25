@@ -8,10 +8,10 @@ the game's source.
 
 ## Download
 
-Get the setup file from the [Releases page](../../releases). If that page is empty, the first demo is still getting its
-last checks. The full game will come later; there is no date yet.
+Get the setup file from the [Releases page](../../releases). The full game will come later; there is no
+date yet.
 
-You can also find Oakhaven through its website, [Hot Springs Games](https://www.hsargames.com/).
+See pictures and more about the game on [Oakhaven's page](https://www.hsargames.com/downloads/oakhaven/).
 
 ## What is in the demo
 
