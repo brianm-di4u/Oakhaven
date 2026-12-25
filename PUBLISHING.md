@@ -16,16 +16,19 @@ to git, and `.gitignore` keeps them out.
 
 ## A new demo
 
-Use the tag `demo-YYYY-MM-DD`. Put the setup file, `HOW-TO-INSTALL.txt` and `SHA256SUMS.txt` in a folder called
-`release` (ignored by git). Write the notes in `release/notes.md`: what is new, what the PC needs, how to install, what
-Windows may show, and the checksum.
+Use the tag `demo-YYYY-MM-DD`. Put the setup file, `HOW-TO-INSTALL.txt`, `LICENSE`, `THIRD-PARTY-NOTICES.md` and
+`SHA256SUMS.txt` in a folder called `release` (ignored by git). Write the notes in `release/notes.md`: what is new, what the
+PC needs, how to install, what Windows may show, and the checksum.
+
+**The license note goes with every release:** add `LICENSE` and `THIRD-PARTY-NOTICES.md` to its files, and repeat the note
+in the release notes.
 
 ```bash
 cd release
-sha256sum Oakhaven-Demo-Setup-YYYY-MM-DD.exe HOW-TO-INSTALL.txt > SHA256SUMS.txt
+sha256sum Oakhaven-Demo-Setup-YYYY-MM-DD.exe HOW-TO-INSTALL.txt LICENSE THIRD-PARTY-NOTICES.md > SHA256SUMS.txt
 gh release create demo-YYYY-MM-DD --repo brianm-di4u/Oakhaven --prerelease --draft \
   --title "Oakhaven demo, Month D, YYYY" --notes-file notes.md \
-  Oakhaven-Demo-Setup-YYYY-MM-DD.exe HOW-TO-INSTALL.txt SHA256SUMS.txt
+  Oakhaven-Demo-Setup-YYYY-MM-DD.exe HOW-TO-INSTALL.txt LICENSE THIRD-PARTY-NOTICES.md SHA256SUMS.txt
 ```
 
 A draft is only visible to maintainers. Download the files from it again and compare size and checksum with the originals:

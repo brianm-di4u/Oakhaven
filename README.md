@@ -58,6 +58,11 @@ Get-FileHash .\Oakhaven-Demo-Setup-2026-12-24.exe -Algorithm SHA256
 The long value must be the same as the one in the release. Capital and small letters do not matter. If it differs, delete
 the file and download it again.
 
+## License
+
+All rights reserved. Everyone may download and play the demo for free, but not sell it, change it or pass it on. See
+[LICENSE](LICENSE).
+
 ## More
 
 - [Feedback form](https://www.hsargames.com/feedback/)
