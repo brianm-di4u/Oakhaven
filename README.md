@@ -18,7 +18,7 @@ See pictures and more about the game on [Oakhaven's page](https://www.hsargames.
 - The beginning of the story: your cottage, your garden and the village
 - The whole first region, the Blooming Meadows, about 13 days in the game
 
-Not in it yet: the other seven regions, brighter house walls at night, and a meadow that visibly recovers as you help it.
+Not in it yet: the other seven regions.
 
 ## What your PC needs
 
