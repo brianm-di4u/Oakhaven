@@ -17,6 +17,7 @@ See pictures and more about the game on [Oakhaven's page](https://www.hsargames.
 
 - The beginning of the story: your cottage, your garden and the village
 - The whole first region, the Blooming Meadows, about 13 days in the game
+- Hens, a goat and a sheep to care for, and furniture for your cottage
 
 Not in it yet: the other seven regions.
 
@@ -44,6 +45,8 @@ in this test version.
 
 If the picture stutters, start **Oakhaven Demo (lighter graphics)** from the Start menu.
 
+To update from an earlier demo, close the game, open the new setup file and choose **Install**. Your saved games stay.
+
 To remove the demo, open Windows **Settings**, then **Apps**, and choose **Oakhaven Demo**. Your saved games stay in the folder.
 
 ## Check the download
@@ -52,7 +55,7 @@ Every release lists the SHA-256 checksum of its files. To compare it, open Power
 with the name of the file you downloaded:
 
 ```powershell
-Get-FileHash .\Oakhaven-Demo-Setup-2026-12-24.exe -Algorithm SHA256
+Get-FileHash .\Oakhaven-Demo-Setup-2026-12-25.exe -Algorithm SHA256
 ```
 
 The long value must be the same as the one in the release. Capital and small letters do not matter. If it differs, delete
