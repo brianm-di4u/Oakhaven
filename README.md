@@ -16,10 +16,11 @@ See pictures and more about the game on [Oakhaven's page](https://www.hsargames.
 ## What is in the demo
 
 - The beginning of the story: your cottage, your garden and the village
-- The whole first region, the Blooming Meadows, about 13 days in the game
+- The whole Blooming Meadows, about 13 days in the game
+- The whole Ancient Forest, with its Elder, its own Guardian and Light magic
 - Hens, a goat and a sheep to care for, and furniture for your cottage
 
-Not in it yet: the other seven regions.
+Not in it yet: the other six regions.
 
 ## What your PC needs
 
@@ -55,7 +56,7 @@ Every release lists the SHA-256 checksum of its files. To compare it, open Power
 with the name of the file you downloaded:
 
 ```powershell
-Get-FileHash .\Oakhaven-Demo-Setup-2026-12-26.exe -Algorithm SHA256
+Get-FileHash .\Oakhaven-Demo-Setup-2026-12-27.exe -Algorithm SHA256
 ```
 
 The long value must be the same as the one in the release. Capital and small letters do not matter. If it differs, delete
