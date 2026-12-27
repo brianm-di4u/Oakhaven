@@ -16,8 +16,8 @@ to git, and `.gitignore` keeps them out.
 
 ## A new demo
 
-Use the tag `demo-YYYY-MM-DD`. Put the setup file, `HOW-TO-INSTALL.txt`, `LICENSE`, `THIRD-PARTY-NOTICES.md` and
-`SHA256SUMS.txt` in a folder called `release` (ignored by git). Write the notes in `release/notes.md`: what is new, what the
+Use the tag `demo-YYYY-MM-DD`, and `demo-YYYY-MM-DD-2` for a second version on the same day. Put the setup file,
+`HOW-TO-INSTALL.txt`, `LICENSE`, `THIRD-PARTY-NOTICES.md` and `SHA256SUMS.txt` in a folder called `release` (ignored by git). Write the notes in `release/notes.md`: what is new, what the
 PC needs, how to install, what Windows may show, and the checksum.
 
 **The license note goes with every release:** add `LICENSE` and `THIRD-PARTY-NOTICES.md` to its files, and repeat the note
@@ -26,7 +26,7 @@ in the release notes.
 ```bash
 cd release
 sha256sum Oakhaven-Demo-Setup-YYYY-MM-DD.exe HOW-TO-INSTALL.txt LICENSE THIRD-PARTY-NOTICES.md > SHA256SUMS.txt
-gh release create demo-YYYY-MM-DD --repo brianm-di4u/Oakhaven --prerelease --draft \
+gh release create demo-YYYY-MM-DD --repo brianm-di4u/Oakhaven --draft \
   --title "Oakhaven demo, Month D, YYYY" --notes-file notes.md \
   Oakhaven-Demo-Setup-YYYY-MM-DD.exe HOW-TO-INSTALL.txt LICENSE THIRD-PARTY-NOTICES.md SHA256SUMS.txt
 ```
@@ -41,15 +41,18 @@ cd check && sha256sum -c SHA256SUMS.txt
 If everything matches, publish it:
 
 ```bash
-gh release edit demo-YYYY-MM-DD --repo brianm-di4u/Oakhaven --draft=false
+gh release edit demo-YYYY-MM-DD --repo brianm-di4u/Oakhaven --draft=false --latest
 ```
+
+GitHub cannot mark a pre-release as the latest release, so demos are normal releases. Their title and notes say that they are
+test versions.
 
 Then change the entry in the website's content file for Oakhaven (version, date, tag, file name, size, checksum). Its
 README shows an example. Never replace a file in a published release: make a new release, so that old checksums stay true.
 
 ## The full game
 
-Use a version tag such as `v1.0.0`, and publish it as a normal release instead of a pre-release.
+Use a version tag such as `v1.0.0`.
 
 **Size limit: every file in a release must be smaller than 2 GiB** (2,147,483,648 bytes). A release may have up to 1,000
 files, and GitHub states no limit for their total size. The demo is about 0.9 GB. When the full game is larger:
