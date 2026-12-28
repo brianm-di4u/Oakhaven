@@ -20,9 +20,10 @@ See pictures and more about the game on [Oakhaven's page](https://www.hsargames.
 - The whole Ancient Forest, with its Elder, its own Guardian and Light magic
 - The whole of Dreamer's Lake, with its Elder, its own Guardian and Dream magic
 - The whole of the Frozen Mountains, with snow, their Elder, their own Guardian and Frost magic
+- The whole of the Golden Dunes, with their Elder, their own Guardian and Fire magic
 - Hens, a goat and a sheep to care for, and furniture for your cottage
 
-Not in it yet: the other four regions.
+Not in it yet: the other three regions.
 
 ## What your PC needs
 
@@ -58,7 +59,7 @@ Every release lists the SHA-256 checksum of its files. To compare it, open Power
 with the name of the file you downloaded:
 
 ```powershell
-Get-FileHash .\Oakhaven-Demo-Setup-2026-12-27-3.exe -Algorithm SHA256
+Get-FileHash .\Oakhaven-Demo-Setup-2026-12-27-4.exe -Algorithm SHA256
 ```
 
 The long value must be the same as the one in the release. Capital and small letters do not matter. If it differs, delete
