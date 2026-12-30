@@ -22,10 +22,11 @@ See pictures and more about the game on [Oakhaven's page](https://www.hsargames.
 - The whole of the Frozen Mountains, with snow, their Elder, their own Guardian and Frost magic
 - The whole of the Golden Dunes, with their Elder, their own Guardian and Fire magic
 - The Crystal Caverns, the Haunted Marshes and the Mushroom Wilds, each with its Elder and its own Guardian
+- The answer to the mystery, and a supper on the village square at the end
 - Seasons that change the village, with autumn leaves, bare winter trees and snow
 - Hens, a goat and a sheep to care for, and furniture for your cottage
 
-All eight regions are open. The mystery in the story has no ending yet.
+All eight regions are open and the mystery has its answer. The game is still being made.
 
 ## What your PC needs
 
@@ -49,7 +50,8 @@ protected your PC. If you downloaded the file from this repository and its check
 **If Windows asks about the firewall, choose Cancel.** The game needs no network. The question comes from a measuring tool
 in this test version.
 
-If the picture stutters, start **Oakhaven Demo (lighter graphics)** from the Start menu.
+If the picture stutters, choose **Settings**, **Graphics**, **Adjust to this computer** in the game, or start **Oakhaven Demo
+(lighter graphics)** from the Start menu.
 
 To update from an earlier demo, close the game, open the new setup file and choose **Install**. Your saved games stay.
 
@@ -61,7 +63,7 @@ Every release lists the SHA-256 checksum of its files. To compare it, open Power
 with the name of the file you downloaded:
 
 ```powershell
-Get-FileHash .\Oakhaven-Demo-Setup-2026-12-28.exe -Algorithm SHA256
+Get-FileHash .\Oakhaven-Demo-Setup-2026-12-30.exe -Algorithm SHA256
 ```
 
 The long value must be the same as the one in the release. Capital and small letters do not matter. If it differs, delete
